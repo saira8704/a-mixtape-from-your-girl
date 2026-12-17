@@ -131,3 +131,114 @@ footer p{color:var(--muted);font-style:italic}
     <div class="section-title">
       <div class="eyebrow">Chapter I</div>
       <h2>A Little Daydream ☁️</h2>
+    </div>
+
+    <article class="song">
+      <div class="song-top"><div class="number">01</div><div><h3>Caribbean Blue</h3><div class="artist">Enya</div></div></div>
+      <p class="note">I don't know why, but whenever I imagine us somewhere in the future, on a cold winter day, with dark cloudy skies outside and the two of us all cozy at home, this song comes to mind. Or maybe we're out for a little walk, enjoying the cold weather, with nowhere particular to go. It's such a specific little picture in my head, and somehow this song belongs to it. I think you'll understand what I mean when you listen to it. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Enya+Caribbean+Blue">Listen to the song ♫</a>
+    </article>
+
+    <article class="song">
+      <div class="song-top"><div class="number">02</div><div><h3>Chemtrails Over the Country Club</h3><div class="artist">Lana Del Rey</div></div></div>
+      <p class="note">This song takes me back to that first summer when we met. I used to listen to it so much back then, so it has a special place in my memories. But now, whenever I hear it, I also imagine sunny afternoons, little picnics, and someday having our own little family. I don't know, there's something about this song that makes me picture all of that. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Lana+Del+Rey+Chemtrails+Over+the+Country+Club">Listen to the song ♫</a>
+    </article>
+
+    <article class="song">
+      <div class="song-top"><div class="number">03</div><div><h3>My Dil Goes Mmmm</h3><div class="artist">Salaam Namaste</div></div></div>
+      <p class="note">Whenever I hear this song, I think of you. Because honestly, whenever I hear your voice or talk to you, my dil goes mmmm. And I have a feeling that when we finally meet, I'll be like this the entire time. You'll probably have no idea how much I'm smiling. 😂❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=My+Dil+Goes+Mmmm+Salaam+Namaste">Listen to the song ♫</a>
+    </article>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><div class="eyebrow">Chapter II</div><h2>Falling for You ♡</h2></div>
+
+    <article class="song">
+      <div class="song-top"><div class="number">04</div><div><h3>I Think They Call This Love</h3><div class="artist">Elliot James Reay</div></div></div>
+      <p class="note">I think I fell for you during our very first conversation. Maybe that's what people mean when they say, "When you know, you know." I didn't know then how much you'd come to mean to me, but something about talking to you just felt right. And well, look at us now. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=I+Think+They+Call+This+Love">Listen to the song ♫</a>
+    </article>
+
+    <article class="song">
+      <div class="song-top"><div class="number">05</div><div><h3>Tum Se Hi</h3><div class="artist">Mohit Chauhan</div></div></div>
+      <p class="note">Tum se hi din hota hai mera, quite literally. 😂 When you don't say good morning, it feels like yesterday never really ended and I'm still carrying the same old day. You've become such a part of my everyday life that I don't quite know how to separate my days from you anymore. And honestly, mera toh mujh mein kuch nahi raha, sab aapka ho gaya. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Mohit+Chauhan+Tum+Se+Hi">Listen to the song ♫</a>
+    </article>
+
+    <article class="song">
+      <div class="song-top"><div class="number">06</div><div><h3>Enna Sona</h3><div class="artist">Arijit Singh</div></div></div>
+      <p class="note">This song makes me want to baby you so much. I just want to protect you, take care of you, spoil you with all the love I have, and sometimes just hide you away from the rest of the world so nothing ever hurts you. You're such a pyaare se person, Bubu. I wish I could wrap you up in all the love and warmth you deserve. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Arijit+Singh+Enna+Sona">Listen to the song ♫</a>
+    </article>
+
+    <article class="song">
+      <div class="song-top"><div class="number">07</div><div><h3>Meri Zindagi Hai Tu</h3><div class="artist">Jubin Nautiyal, Neeti Mohan</div></div></div>
+      <p class="note">I don't think I can explain this one better than its title. You feel so deeply woven into my life that when I think about the things that make my life mine, you're always there. It's you, Bubu. Meri zindagi hai tu. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Meri+Zindagi+Hai+Tu">Listen to the song ♫</a>
+    </article>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><div class="eyebrow">Chapter III</div><h2>Things I Feel but Don't Always Say ✉️</h2></div>
+
+    <article class="song">
+      <div class="song-top"><div class="number">08</div><div><h3>Ikko Mikke</h3><div class="artist">Satinder Sartaaj</div></div></div>
+      <p class="note">I think this song will always remind me of one particular moment that I haven't even lived yet. The day we get married. I imagine it playing somewhere in my mind, and all I'll be thinking is, "Finally. We're here. After everything, we're finally one." No more imagining what it would be like to have you beside me, no more counting the days until we meet. Just you and me, beginning our life together. I really hope this song gets to be part of that day. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Ikko+Mikke+Satinder+Sartaaj">Listen to the song ♫</a>
+    </article>
+
+    <article class="song">
+      <div class="song-top"><div class="number">09</div><div><h3>Baat Ankahi</h3><div class="artist">Your chosen version ♡</div></div></div>
+      <p class="note">Sometimes we don't get along, sometimes one of us is upset with the other, and there are things we don't quite know how to say. I think that's what this song reminds me of. All those little feelings that remain unspoken, even when we're not on the best terms. Because even when I'm upset with you, there's always so much I wish I could say. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Baat+Ankahi+song">Listen to the song ♫</a>
+    </article>
+
+    <article class="song">
+      <div class="song-top"><div class="number">10</div><div><h3>Baarish Mein Phir</h3><div class="artist">Saahel</div></div></div>
+      <p class="note">I just really like this song, Bubu. Nothing complicated about it. I wanted to add it to this little mixtape so you could listen to it too. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Saahel+Baarish+Mein+Phir">Listen to the song ♫</a>
+    </article>
+
+    <article class="song">
+      <div class="song-top"><div class="number">11</div><div><h3>So Easy to Fall in Love</h3><div class="artist">Olivia Dean</div></div></div>
+      <p class="note">Falling in love with you felt so effortless, almost without me noticing when it happened. And this song makes me imagine us going out for coffee someday, walking around afterwards, me holding your arm and probably talking your ears off. Just a simple little date with you. Somehow, that sounds like a perfect day to me. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=So+Easy+to+Fall+in+Love">Listen to the song ♫</a>
+    </article>
+
+    <article class="song">
+      <div class="song-top"><div class="number">12</div><div><h3>Bina Mahi</h3><div class="artist">Nusrat Fateh Ali Khan</div></div></div>
+      <p class="note">You know how sometimes I just can't end my day without talking to you? And even if a new morning comes, it doesn't quite feel like a new day until we've talked. My days feel a little incomplete without you. And when you're upset with me, well, meri neend toh urr jaati hai. 😂 My overthinking takes over, and suddenly I have a hundred things running through my head. I guess this song reminds me of just how much I miss you when you're not okay with me. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Nusrat+Fateh+Ali+Khan+Bina+Mahi">Listen to the song ♫</a>
+    </article>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><div class="eyebrow">Chapter IV</div><h2>A Love That Stays ✨</h2></div>
+
+    <article class="song">
+      <div class="song-top"><div class="number">13</div><div><h3>Yeh Hum Aa Gaye Kahan</h3><div class="artist">Your chosen version ♡</div></div></div>
+      <p class="note">I think this song will make me smile when we finally meet in Nepal. I can already imagine us looking at each other and thinking, "Yeh hum aa gaye hain kahan!" 😂❤️ I don't have some deep explanation for this one. I just like it, and somehow it belongs to that little daydream of ours.</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Yeh+Hum+Aa+Gaye+Kahan">Listen to the song ♫</a>
+    </article>
+
+    <article class="song">
+      <div class="song-top"><div class="number">14</div><div><h3>A Thousand Years</h3><div class="artist">John Michael</div></div></div>
+      <p class="note">I think of this song as a little promise to you. Time feels different when I'm with you. Hours can pass while we're talking, and somehow it never feels like enough. When I'm with you, even my worries seem to disappear for a while. I could spend a whole lifetime with you and still wish for a little more time. And whatever life brings our way, I want you to know that I'll always be by your side, my love. No matter how much time passes, I'll keep choosing you. ❤️</p>
+      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=A+Thousand+Years+John+Michael">Listen to the song ♫</a>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="heart">♡ ✦ ♡</div>
+  <div class="eyebrow">the last little note</div>
+  <h2>For you, always.</h2>
+  <p>Some songs say the things I don't always know how to.</p>
+  <p>Happy listening, my love. ❤️</p>
+  <div class="heart">☁️</div>
+</footer>
+
+</body>
+</html>
