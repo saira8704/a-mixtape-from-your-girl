@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Mixtape From Your Girl ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+:root {
+  --lavender:#dcd5f5;
+  --blue:#c9dcf6;
+  --ink:#45415f;
+  --muted:#77728e;
+  --paper:#fffdfd;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  color:var(--ink);
+  font-family:'DM Sans',sans-serif;
+  background:linear-gradient(140deg,#e7def8,#d8e8fa,#f6edff);
+  background-attachment:fixed;
+}
+header{
+  min-height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:30px 20px;
+}
+.eyebrow{
+  letter-spacing:3px;
+  text-transform:uppercase;
+  font-size:11px;
+  color:var(--muted);
+}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}
+h1{font-size:clamp(42px,8vw,76px);margin:22px 0 12px}
+header p{font-size:15px;color:var(--muted);font-style:italic}
+.heart{font-size:34px;margin:15px}
+button{
+  border:0;
+  cursor:pointer;
+  font:inherit;
+}
+.enter{
+  margin-top:25px;
+  padding:14px 28px;
+  border-radius:30px;
+  background:#8278ad;
+  color:white;
+  box-shadow:0 8px 22px #8278ad40;
+}
+main{max-width:850px;margin:auto;padding:20px}
+.intro{text-align:center;padding:35px 10px}
+.intro h2{font-size:34px}
+.section{margin:45px 0}
+.section-title{text-align:center;margin-bottom:22px}
+.section-title h2{font-size:29px;margin:8px}
+.song{
+  background:#ffffffc9;
+  border:1px solid #ffffff;
+  border-radius:20px;
+  padding:22px;
+  margin:16px 0;
+  box-shadow:0 8px 25px #66608012;
+}
+.song-top{display:flex;gap:15px;align-items:center}
+.number{
+  width:43px;height:43px;flex-shrink:0;
+  border-radius:13px;
+  background:linear-gradient(135deg,#e7dcfa,#d4e8fa);
+  display:grid;place-items:center;
+  font-family:'Playfair Display',serif;
+  font-size:19px;
+}
+.song h3{font-size:21px;margin:0 0 5px}
+.artist{font-size:12px;color:var(--muted)}
+.note{
+  line-height:1.8;
+  font-size:14px;
+  margin:19px 0;
+  color:#5d5874;
+}
+.listen{
+  display:inline-block;
+  text-decoration:none;
+  background:#e8e2f7;
+  color:#575078;
+  border-radius:25px;
+  padding:10px 17px;
+  font-size:12px;
+}
+.listen:hover{background:#d8d0f1}
+footer{text-align:center;padding:70px 20px 90px}
+footer h2{font-size:34px}
+footer p{color:var(--muted);font-style:italic}
+.star{position:fixed;pointer-events:none;opacity:.35;color:white}
+@media(max-width:500px){
+  main{padding:14px}
+  .song{padding:18px}
+  .note{font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">a little collection made with love</div>
+  <div class="heart">♡</div>
+  <h1>A Mixtape<br><i>From Your Girl</i></h1>
+  <p>a little music, a lot of love, and countless thoughts of you ♡</p>
+  <button class="enter" onclick="document.getElementById('mixtape').scrollIntoView({behavior:'smooth'})">
+    Open your mixtape ✦
+  </button>
+</header>
+
+<main id="mixtape">
+  <div class="intro">
+    <div class="eyebrow">a collection for one person</div>
+    <h2>For Bubu ♡</h2>
+    <p>Every song has a little something I wanted you to know.</p>
+    <p>Some are memories, some are daydreams, and some are simply songs I want you to hear.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-title">
+      <div class="eyebrow">Chapter I</div>
+      <h2>A Little Daydream ☁️</h2>
