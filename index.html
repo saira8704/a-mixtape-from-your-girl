@@ -1,244 +1,479 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>A Mixtape From Your Girl ♡</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
 
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
 :root {
-  --lavender:#dcd5f5;
-  --blue:#c9dcf6;
-  --ink:#45415f;
-  --muted:#77728e;
-  --paper:#fffdfd;
+  --blue:#b9d9f5;
+  --blue-dark:#477ca9;
+  --green:#c9dfc5;
+  --green-dark:#668c68;
+  --purple:#d9c9ed;
+  --purple-dark:#8064a5;
+  --cream:#fffaf0;
+  --ink:#41445b;
+  --paper:#fffdf7;
 }
-*{box-sizing:border-box}
-body{
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
   margin:0;
   color:var(--ink);
   font-family:'DM Sans',sans-serif;
-  background:linear-gradient(140deg,#e7def8,#d8e8fa,#f6edff);
-  background-attachment:fixed;
+  background-color:#eaf0ee;
+  background-image:
+    radial-gradient(#b9cdd0 0.8px,transparent 0.8px);
+  background-size:19px 19px;
 }
-header{
-  min-height:90vh;
+a {color:inherit}
+button {font:inherit}
+.cover {
+  min-height:100vh;
+  padding:55px 22px;
   display:flex;
-  flex-direction:column;
-  justify-content:center;
   align-items:center;
-  text-align:center;
-  padding:30px 20px;
+  justify-content:center;
 }
-.eyebrow{
+.cover-paper {
+  position:relative;
+  width:min(680px,100%);
+  padding:65px 25px;
+  text-align:center;
+  background:var(--cream);
+  border:1px solid #e9dfcf;
+  box-shadow:8px 10px 0 #c7d8d4,0 20px 50px #667d7b30;
+  transform:rotate(-1deg);
+}
+.tape {
+  position:absolute;
+  top:-13px;
+  left:calc(50% - 48px);
+  width:96px;
+  height:28px;
+  background:#b9d9f5bb;
+  transform:rotate(-4deg);
+}
+.cover .tiny {
+  color:var(--purple-dark);
   letter-spacing:3px;
   text-transform:uppercase;
   font-size:11px;
-  color:var(--muted);
 }
-h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}
-h1{font-size:clamp(42px,8vw,76px);margin:22px 0 12px}
-header p{font-size:15px;color:var(--muted);font-style:italic}
-.heart{font-size:34px;margin:15px}
-button{
-  border:0;
-  cursor:pointer;
-  font:inherit;
-}
-.enter{
-  margin-top:25px;
-  padding:14px 28px;
-  border-radius:30px;
-  background:#8278ad;
-  color:white;
-  box-shadow:0 8px 22px #8278ad40;
-}
-main{max-width:850px;margin:auto;padding:20px}
-.intro{text-align:center;padding:35px 10px}
-.intro h2{font-size:34px}
-.section{margin:45px 0}
-.section-title{text-align:center;margin-bottom:22px}
-.section-title h2{font-size:29px;margin:8px}
-.song{
-  background:#ffffffc9;
-  border:1px solid #ffffff;
-  border-radius:20px;
-  padding:22px;
-  margin:16px 0;
-  box-shadow:0 8px 25px #66608012;
-}
-.song-top{display:flex;gap:15px;align-items:center}
-.number{
-  width:43px;height:43px;flex-shrink:0;
-  border-radius:13px;
-  background:linear-gradient(135deg,#e7dcfa,#d4e8fa);
-  display:grid;place-items:center;
+.cover h1 {
   font-family:'Playfair Display',serif;
-  font-size:19px;
+  font-size:clamp(42px,9vw,70px);
+  line-height:1.1;
+  margin:25px 0 15px;
+  color:#566f91;
 }
-.song h3{font-size:21px;margin:0 0 5px}
-.artist{font-size:12px;color:var(--muted)}
-.note{
-  line-height:1.8;
-  font-size:14px;
-  margin:19px 0;
-  color:#5d5874;
+.cover .subtitle {
+  font-family:'Caveat',cursive;
+  font-size:25px;
+  color:var(--green-dark);
 }
-.listen{
+.doodle {font-size:35px;margin:18px}
+.open-btn,.listen {
   display:inline-block;
   text-decoration:none;
-  background:#e8e2f7;
-  color:#575078;
-  border-radius:25px;
-  padding:10px 17px;
-  font-size:12px;
+  border:0;
+  border-radius:30px;
+  padding:13px 23px;
+  background:#d9c9ed;
+  color:#57466f;
+  font-weight:700;
+  transition:.2s;
 }
-.listen:hover{background:#d8d0f1}
-footer{text-align:center;padding:70px 20px 90px}
-footer h2{font-size:34px}
-footer p{color:var(--muted);font-style:italic}
-.star{position:fixed;pointer-events:none;opacity:.35;color:white}
-@media(max-width:500px){
-  main{padding:14px}
-  .song{padding:18px}
-  .note{font-size:13px}
+.open-btn:hover,.listen:hover {
+  transform:translateY(-3px);
+  box-shadow:0 6px 15px #8d77a533;
+}
+.section {
+  max-width:900px;
+  margin:65px auto;
+  padding:0 20px;
+}
+.intro {
+  text-align:center;
+  margin-bottom:45px;
+}
+.intro h2 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(30px,6vw,43px);
+  color:#637c9f;
+  margin:10px 0;
+}
+.intro p {color:#72758a;line-height:1.8}
+.kicker {
+  font-size:11px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--purple-dark);
+}
+.chapter {
+  margin:55px 0 20px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.chapter h2 {
+  font-family:'Playfair Display',serif;
+  font-size:27px;
+  font-weight:500;
+  margin:0;
+}
+.chapter span {
+  font-family:'Caveat',cursive;
+  font-size:19px;
+  color:#777c91;
+}
+.chapter:after {
+  content:"";
+  height:1px;
+  flex:1;
+  background:#b8c8c5;
+}
+.song {
+  position:relative;
+  margin:22px 0;
+  padding:25px;
+  background:var(--paper);
+  border:1px solid #e8e0d5;
+  box-shadow:4px 5px 0 #cbd7d0;
+  border-radius:3px 12px 4px 10px;
+}
+.song:nth-child(odd) {transform:rotate(.25deg)}
+.song:nth-child(even) {transform:rotate(-.25deg)}
+.song:before {
+  content:"";
+  position:absolute;
+  top:-9px;
+  left:35px;
+  width:65px;
+  height:20px;
+  background:#c9dfc5c9;
+  transform:rotate(-5deg);
+}
+.song.blue:before {background:#b9d9f5cc}
+.song.purple:before {background:#d9c9edcc}
+.song-top {
+  display:flex;
+  align-items:center;
+  gap:13px;
+}
+.number {
+  width:37px;
+  height:37px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:#dceaf5;
+  color:#52769c;
+  font-weight:700;
+  flex-shrink:0;
+}
+.green .number {background:#e1eddd;color:#668c68}
+.purple .number {background:#eee5f7;color:#8064a5}
+.song h3 {
+  font-family:'Playfair Display',serif;
+  font-size:22px;
+  margin:0;
+  font-weight:600;
+}
+.artist {
+  color:#858397;
+  font-size:12px;
+  margin-top:5px;
+}
+.note {
+  margin:20px 0;
+  line-height:1.85;
+  font-size:14px;
+  color:#606276;
+}
+.listen {
+  font-size:12px;
+  padding:10px 17px;
+  background:#dceaf5;
+  color:#496e91;
+}
+.green .listen {background:#e1eddd;color:#567b59}
+.purple .listen {background:#eee5f7;color:#745b94}
+.footer {
+  text-align:center;
+  padding:55px 20px 65px;
+  color:#6d7891;
+}
+.footer .script {
+  font-family:'Caveat',cursive;
+  font-size:27px;
+  color:#8064a5;
+}
+.footer .stars {font-size:22px;letter-spacing:9px}
+@media(max-width:500px) {
+  .cover-paper {padding:55px 18px}
+  .song {padding:22px 17px}
+  .song h3 {font-size:19px}
+  .note {font-size:13px}
+  .chapter h2 {font-size:23px}
 }
 </style>
 </head>
+
 <body>
 
-<header>
-  <div class="eyebrow">a little collection made with love</div>
-  <div class="heart">♡</div>
-  <h1>A Mixtape<br><i>From Your Girl</i></h1>
-  <p>a little music, a lot of love, and countless thoughts of you ♡</p>
-  <button class="enter" onclick="document.getElementById('mixtape').scrollIntoView({behavior:'smooth'})">
-    Open your mixtape ✦
-  </button>
-</header>
+<section class="cover" id="home">
+  <div class="cover-paper">
+    <div class="tape"></div>
+    <p class="tiny">a little collection of feelings</p>
+    <div class="doodle">🎧 ♡ ☁️</div>
+    <h1>A Mixtape<br>From Your Girl</h1>
+    <p class="subtitle">a little music, a lot of love, and countless thoughts of you ♡</p>
+    <div class="doodle">💙 💚 💜</div>
+    <a href="#mixtape" class="open-btn">Open your mixtape ♡</a>
+    <p class="tiny" style="margin-top:35px">made of songs & little memories</p>
+  </div>
+</section>
 
-<main id="mixtape">
+<main id="mixtape" class="section">
+
   <div class="intro">
-    <div class="eyebrow">a collection for one person</div>
-    <h2>For Bubu ♡</h2>
-    <p>Every song has a little something I wanted you to know.</p>
-    <p>Some are memories, some are daydreams, and some are simply songs I want you to hear.</p>
+    <p class="kicker">A collection of little things</p>
+    <h2>For the moments that remind me of you</h2>
+    <p>Some songs are just songs. And then there are the ones that somehow become people, memories, places and feelings.</p>
+    <p>These are a few of mine. ♡</p>
   </div>
 
-  <div class="section">
-    <div class="section-title">
-      <div class="eyebrow">Chapter I</div>
-      <h2>A Little Daydream ☁️</h2>
+  <div class="chapter">
+    <h2>I. A Little Daydream</h2>
+    <span>clouds, summers & you</span>
+  </div>
+
+  <article class="song blue">
+    <div class="song-top">
+      <div class="number">01</div>
+      <div>
+        <h3>Caribbean Blue</h3>
+        <div class="artist">Enya · 2009 Remaster</div>
+      </div>
     </div>
+    <p class="note">I don't know why, but whenever I imagine us somewhere in the future, on a cold winter day, with dark cloudy skies outside and the two of us all cozy at home, this song comes to mind. Or maybe we're out for a little walk, enjoying the cold weather, with nowhere particular to go. It's such a specific little picture in my head, and somehow this song belongs to it. I think you'll understand what I mean when you listen to it. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=T5vdZKGiDiE" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">01</div><div><h3>Caribbean Blue</h3><div class="artist">Enya</div></div></div>
-      <p class="note">I don't know why, but whenever I imagine us somewhere in the future, on a cold winter day, with dark cloudy skies outside and the two of us all cozy at home, this song comes to mind. Or maybe we're out for a little walk, enjoying the cold weather, with nowhere particular to go. It's such a specific little picture in my head, and somehow this song belongs to it. I think you'll understand what I mean when you listen to it. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Enya+Caribbean+Blue">Listen to the song ♫</a>
-    </article>
+  <article class="song green">
+    <div class="song-top">
+      <div class="number">02</div>
+      <div>
+        <h3>Chemtrails Over the Country Club</h3>
+        <div class="artist">Lana Del Rey</div>
+      </div>
+    </div>
+    <p class="note">This song takes me back to that first summer when we met. I used to listen to it so much back then, so it has a special place in my memories. But now, whenever I hear it, I also imagine sunny afternoons, little picnics, and someday having our own little family. I don't know, there's something about this song that makes me picture all of that. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=vBHild0PiTE" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">02</div><div><h3>Chemtrails Over the Country Club</h3><div class="artist">Lana Del Rey</div></div></div>
-      <p class="note">This song takes me back to that first summer when we met. I used to listen to it so much back then, so it has a special place in my memories. But now, whenever I hear it, I also imagine sunny afternoons, little picnics, and someday having our own little family. I don't know, there's something about this song that makes me picture all of that. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Lana+Del+Rey+Chemtrails+Over+the+Country+Club">Listen to the song ♫</a>
-    </article>
+  <article class="song purple">
+    <div class="song-top">
+      <div class="number">03</div>
+      <div>
+        <h3>My Dil Goes Mmmm</h3>
+        <div class="artist">Salaam Namaste</div>
+      </div>
+    </div>
+    <p class="note">Whenever I hear this song, I think of you. Because honestly, whenever I hear your voice or talk to you, my dil goes mmmm. And I have a feeling that when we finally meet, I'll be like this the entire time. You'll probably have no idea how much I'm smiling. 😂❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=fV4x7OCqFLA" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">03</div><div><h3>My Dil Goes Mmmm</h3><div class="artist">Salaam Namaste</div></div></div>
-      <p class="note">Whenever I hear this song, I think of you. Because honestly, whenever I hear your voice or talk to you, my dil goes mmmm. And I have a feeling that when we finally meet, I'll be like this the entire time. You'll probably have no idea how much I'm smiling. 😂❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=My+Dil+Goes+Mmmm+Salaam+Namaste">Listen to the song ♫</a>
-    </article>
+  <div class="chapter">
+    <h2>II. Falling for You</h2>
+    <span>somewhere between hello & forever</span>
   </div>
 
-  <div class="section">
-    <div class="section-title"><div class="eyebrow">Chapter II</div><h2>Falling for You ♡</h2></div>
+  <article class="song purple">
+    <div class="song-top">
+      <div class="number">04</div>
+      <div>
+        <h3>I Think They Call This Love</h3>
+        <div class="artist">Matthew Ifield · Cover</div>
+      </div>
+    </div>
+    <p class="note">I think I fell for you during our very first conversation. Maybe that's what people mean when they say, "When you know, you know." I didn't know then how much you'd come to mean to me, but something about talking to you just felt right. And well, look at us now. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=CnEqrgMlWLQ" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">04</div><div><h3>I Think They Call This Love</h3><div class="artist">Elliot James Reay</div></div></div>
-      <p class="note">I think I fell for you during our very first conversation. Maybe that's what people mean when they say, "When you know, you know." I didn't know then how much you'd come to mean to me, but something about talking to you just felt right. And well, look at us now. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=I+Think+They+Call+This+Love">Listen to the song ♫</a>
-    </article>
+  <article class="song blue">
+    <div class="song-top">
+      <div class="number">05</div>
+      <div>
+        <h3>Tum Se Hi</h3>
+        <div class="artist">Mohit Chauhan</div>
+      </div>
+    </div>
+    <p class="note">Tum se hi din hota hai mera, quite literally. 😂 When you don't say good morning, it feels like yesterday never really ended and I'm still carrying the same old day. You've become such a part of my everyday life that I don't quite know how to separate my days from you anymore. And honestly, mera toh mujh mein kuch nahi raha, sab aapka ho gaya. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=mt9xg0mmt28" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">05</div><div><h3>Tum Se Hi</h3><div class="artist">Mohit Chauhan</div></div></div>
-      <p class="note">Tum se hi din hota hai mera, quite literally. 😂 When you don't say good morning, it feels like yesterday never really ended and I'm still carrying the same old day. You've become such a part of my everyday life that I don't quite know how to separate my days from you anymore. And honestly, mera toh mujh mein kuch nahi raha, sab aapka ho gaya. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Mohit+Chauhan+Tum+Se+Hi">Listen to the song ♫</a>
-    </article>
+  <article class="song green">
+    <div class="song-top">
+      <div class="number">06</div>
+      <div>
+        <h3>Enna Sona</h3>
+        <div class="artist">Arijit Singh</div>
+      </div>
+    </div>
+    <p class="note">This song makes me want to baby you so much. I just want to protect you, take care of you, spoil you with all the love I have, and sometimes just hide you away from the rest of the world so nothing ever hurts you. You're such a pyaare se person, Bubu. I wish I could wrap you up in all the love and warmth you deserve. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=mrdRHsIkK_c" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">06</div><div><h3>Enna Sona</h3><div class="artist">Arijit Singh</div></div></div>
-      <p class="note">This song makes me want to baby you so much. I just want to protect you, take care of you, spoil you with all the love I have, and sometimes just hide you away from the rest of the world so nothing ever hurts you. You're such a pyaare se person, Bubu. I wish I could wrap you up in all the love and warmth you deserve. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Arijit+Singh+Enna+Sona">Listen to the song ♫</a>
-    </article>
+  <article class="song purple">
+    <div class="song-top">
+      <div class="number">07</div>
+      <div>
+        <h3>Meri Zindagi Hai Tu</h3>
+        <div class="artist">Asim Azhar & Sabri Sisters</div>
+      </div>
+    </div>
+    <p class="note">I don't think I can explain this one better than its title. You feel so deeply woven into my life that when I think about the things that make my life mine, you're always there. It's you, Bubu. Meri zindagi hai tu. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=nYvwY9yLNSA" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">07</div><div><h3>Meri Zindagi Hai Tu</h3><div class="artist">Jubin Nautiyal, Neeti Mohan</div></div></div>
-      <p class="note">I don't think I can explain this one better than its title. You feel so deeply woven into my life that when I think about the things that make my life mine, you're always there. It's you, Bubu. Meri zindagi hai tu. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Meri+Zindagi+Hai+Tu">Listen to the song ♫</a>
-    </article>
+  <div class="chapter">
+    <h2>III. Things I Feel but Don't Always Say</h2>
+    <span>the little things in between</span>
   </div>
 
-  <div class="section">
-    <div class="section-title"><div class="eyebrow">Chapter III</div><h2>Things I Feel but Don't Always Say ✉️</h2></div>
+  <article class="song green">
+    <div class="song-top">
+      <div class="number">08</div>
+      <div>
+        <h3>Ikko Mikke</h3>
+        <div class="artist">Satinder Sartaaj</div>
+      </div>
+    </div>
+    <p class="note">I think this song will always remind me of one particular moment that I haven't even lived yet. The day we get married. I imagine it playing somewhere in my mind, and all I'll be thinking is, "Finally. We're here. After everything, we're finally one." No more imagining what it would be like to have you beside me, no more counting the days until we meet. Just you and me, beginning our life together. I really hope this song gets to be part of that day. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=jZ7LFwaggyI" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">08</div><div><h3>Ikko Mikke</h3><div class="artist">Satinder Sartaaj</div></div></div>
-      <p class="note">I think this song will always remind me of one particular moment that I haven't even lived yet. The day we get married. I imagine it playing somewhere in my mind, and all I'll be thinking is, "Finally. We're here. After everything, we're finally one." No more imagining what it would be like to have you beside me, no more counting the days until we meet. Just you and me, beginning our life together. I really hope this song gets to be part of that day. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Ikko+Mikke+Satinder+Sartaaj">Listen to the song ♫</a>
-    </article>
+  <article class="song purple">
+    <div class="song-top">
+      <div class="number">09</div>
+      <div>
+        <h3>Baat Ankahi</h3>
+        <div class="artist">Kaavish & Samra Khan</div>
+      </div>
+    </div>
+    <p class="note">Sometimes we don't get along, sometimes one of us is upset with the other, and there are things we don't quite know how to say. I think that's what this song reminds me of. All those little feelings that remain unspoken, even when we're not on the best terms. Because even when I'm upset with you, there's always so much I wish I could say. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=rn9aNVsABvc" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">09</div><div><h3>Baat Ankahi</h3><div class="artist">Your chosen version ♡</div></div></div>
-      <p class="note">Sometimes we don't get along, sometimes one of us is upset with the other, and there are things we don't quite know how to say. I think that's what this song reminds me of. All those little feelings that remain unspoken, even when we're not on the best terms. Because even when I'm upset with you, there's always so much I wish I could say. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Baat+Ankahi+song">Listen to the song ♫</a>
-    </article>
+  <article class="song blue">
+    <div class="song-top">
+      <div class="number">10</div>
+      <div>
+        <h3>Baarish Mein Phir</h3>
+        <div class="artist">Saahel</div>
+      </div>
+    </div>
+    <p class="note">I just really like this song, Bubu. Nothing complicated about it. I wanted to add it to this little mixtape so you could listen to it too. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=BOT2xL1-p6Q" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">10</div><div><h3>Baarish Mein Phir</h3><div class="artist">Saahel</div></div></div>
-      <p class="note">I just really like this song, Bubu. Nothing complicated about it. I wanted to add it to this little mixtape so you could listen to it too. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Saahel+Baarish+Mein+Phir">Listen to the song ♫</a>
-    </article>
+  <article class="song green">
+    <div class="song-top">
+      <div class="number">11</div>
+      <div>
+        <h3>So Easy (To Fall in Love)</h3>
+        <div class="artist">Olivia Dean</div>
+      </div>
+    </div>
+    <p class="note">Falling in love with you felt so effortless, almost without me noticing when it happened. And this song makes me imagine us going out for coffee someday, walking around afterwards, me holding your arm and probably talking your ears off. Just a simple little date with you. Somehow, that sounds like a perfect day to me. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=3sur4BmjQt8" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">11</div><div><h3>So Easy to Fall in Love</h3><div class="artist">Olivia Dean</div></div></div>
-      <p class="note">Falling in love with you felt so effortless, almost without me noticing when it happened. And this song makes me imagine us going out for coffee someday, walking around afterwards, me holding your arm and probably talking your ears off. Just a simple little date with you. Somehow, that sounds like a perfect day to me. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=So+Easy+to+Fall+in+Love">Listen to the song ♫</a>
-    </article>
+  <article class="song purple">
+    <div class="song-top">
+      <div class="number">12</div>
+      <div>
+        <h3>Bina Mahi</h3>
+        <div class="artist">Nusrat Fateh Ali Khan</div>
+      </div>
+    </div>
+    <p class="note">You know how sometimes I just can't end my day without talking to you? And even if a new morning comes, it doesn't quite feel like a new day until we've talked. My days feel a little incomplete without you. And when you're upset with me, well, meri neend toh urr jaati hai. 😂 My overthinking takes over, and suddenly I have a hundred things running through my head. I guess this song reminds me of just how much I miss you when you're not okay with me. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=tbM8d7b7WSk" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">12</div><div><h3>Bina Mahi</h3><div class="artist">Nusrat Fateh Ali Khan</div></div></div>
-      <p class="note">You know how sometimes I just can't end my day without talking to you? And even if a new morning comes, it doesn't quite feel like a new day until we've talked. My days feel a little incomplete without you. And when you're upset with me, well, meri neend toh urr jaati hai. 😂 My overthinking takes over, and suddenly I have a hundred things running through my head. I guess this song reminds me of just how much I miss you when you're not okay with me. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Nusrat+Fateh+Ali+Khan+Bina+Mahi">Listen to the song ♫</a>
-    </article>
+  <div class="chapter">
+    <h2>IV. A Love That Stays</h2>
+    <span>the places we'll go & the time we'll share</span>
   </div>
 
-  <div class="section">
-    <div class="section-title"><div class="eyebrow">Chapter IV</div><h2>A Love That Stays ✨</h2></div>
+  <article class="song blue">
+    <div class="song-top">
+      <div class="number">13</div>
+      <div>
+        <h3>Yeh Hum Aa Gaye Hain Kahan</h3>
+        <div class="artist">Lata Mangeshkar & Udit Narayan</div>
+      </div>
+    </div>
+    <p class="note">I think this song will make me smile when we finally meet in Nepal. I can already imagine us looking at each other and thinking, "Yeh hum aa gaye hain kahan!" 😂❤️ I don't have some deep explanation for this one. I just like it, and somehow it belongs to that little daydream of ours.</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=ZmZOT9IbaaM" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">13</div><div><h3>Yeh Hum Aa Gaye Kahan</h3><div class="artist">Your chosen version ♡</div></div></div>
-      <p class="note">I think this song will make me smile when we finally meet in Nepal. I can already imagine us looking at each other and thinking, "Yeh hum aa gaye hain kahan!" 😂❤️ I don't have some deep explanation for this one. I just like it, and somehow it belongs to that little daydream of ours.</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=Yeh+Hum+Aa+Gaye+Kahan">Listen to the song ♫</a>
-    </article>
+  <article class="song purple">
+    <div class="song-top">
+      <div class="number">14</div>
+      <div>
+        <h3>A Thousand Years</h3>
+        <div class="artist">John Michael Howell, JVKE & ZVC</div>
+      </div>
+    </div>
+    <p class="note">I think of this song as a little promise to you. Time feels different when I'm with you. Hours can pass while we're talking, and somehow it never feels like enough. When I'm with you, even my worries seem to disappear for a while. I could spend a whole lifetime with you and still wish for a little more time. And whatever life brings our way, I want you to know that I'll always be by your side, my love. No matter how much time passes, I'll keep choosing you. ❤️</p>
+    <a class="listen" href="https://www.youtube.com/watch?v=vezI8Opd8a4" target="_blank" rel="noopener">♫ Listen to this song</a>
+  </article>
 
-    <article class="song">
-      <div class="song-top"><div class="number">14</div><div><h3>A Thousand Years</h3><div class="artist">John Michael</div></div></div>
-      <p class="note">I think of this song as a little promise to you. Time feels different when I'm with you. Hours can pass while we're talking, and somehow it never feels like enough. When I'm with you, even my worries seem to disappear for a while. I could spend a whole lifetime with you and still wish for a little more time. And whatever life brings our way, I want you to know that I'll always be by your side, my love. No matter how much time passes, I'll keep choosing you. ❤️</p>
-      <a class="listen" target="_blank" href="https://www.youtube.com/results?search_query=A+Thousand+Years+John+Michael">Listen to the song ♫</a>
-    </article>
-  </div>
 </main>
 
-<footer>
-  <div class="heart">♡ ✦ ♡</div>
-  <div class="eyebrow">the last little note</div>
-  <h2>For you, always.</h2>
-  <p>Some songs say the things I don't always know how to.</p>
-  <p>Happy listening, my love. ❤️</p>
-  <div class="heart">☁️</div>
+<footer class="footer">
+  <div class="stars">✦ ♡ ✦</div>
+  <p class="script">Made with love, by your girl.</p>
+  <p>That's the whole mixtape. For now. ♡</p>
+  <a href="#home" style="color:#7187a3;text-decoration:none;font-size:13px">↑ Back to the beginning</a>
 </footer>
 
 </body>
 </html>
+
+Attachments area
+Preview YouTube video Caribbean Blue (2009 Remaster)Preview YouTube video Caribbean Blue (2009 Remaster)
+
+Preview YouTube video Lana Del Rey - Chemtrails Over The Country Club (Official Music Video)Preview YouTube video Lana Del Rey - Chemtrails Over The Country Club (Official Music Video)
+
+Preview YouTube video My Dil Goes Mmmm | Full Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Shaan, Gayatri IyerPreview YouTube video My Dil Goes Mmmm | Full Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Shaan, Gayatri Iyer
+
+Preview YouTube video I Think They Call This Love (Cover)Preview YouTube video I Think They Call This Love (Cover)
+
+Preview YouTube video Full Video: Tum Se Hi | Jab We Met | Kareena Kapoor, Shahid Kapoor | Pritam | Mohit ChauhanPreview YouTube video Full Video: Tum Se Hi | Jab We Met | Kareena Kapoor, Shahid Kapoor | Pritam | Mohit Chauhan
+
+Preview YouTube video Enna Sona - Official Music Video | OK Jaanu | Arijit Singh | Shraddha Kapoor | Aditya Roy KapoorPreview YouTube video Enna Sona - Official Music Video | OK Jaanu | Arijit Singh | Shraddha Kapoor | Aditya Roy Kapoor
+
+Preview YouTube video MERI ZINDAGI HAI TU | OST | ASIM AZHAR | SABRI SISTERS | ARY DIGITALPreview YouTube video MERI ZINDAGI HAI TU | OST | ASIM AZHAR | SABRI SISTERS | ARY DIGITAL
+
+Preview YouTube video Ikko Mikke - Sanu ajkal sheesha bada ched da | Punjabi Romantic Hits | Satinder Sartaaj punjabi songPreview YouTube video Ikko Mikke - Sanu ajkal sheesha bada ched da | Punjabi Romantic Hits | Satinder Sartaaj punjabi song
+
+Preview YouTube video Kaavish - Baat Unkahi feat. Samra KhanPreview YouTube video Kaavish - Baat Unkahi feat. Samra Khan
+
+Preview YouTube video Saahel - Baarish Mein Phir (Official Music Video)Preview YouTube video Saahel - Baarish Mein Phir (Official Music Video)
+
+Preview YouTube video Olivia Dean - So Easy (To Fall In Love)Preview YouTube video Olivia Dean - So Easy (To Fall In Love)
+
+Preview YouTube video Bina MahiPreview YouTube video Bina Mahi
+
+Preview YouTube video Yeh Hum Aa Gaye Hain Kahaan | Song with Lyrics | Veer Zaara | Shah Rukh Khan, Preity | Javed AkhtarPreview YouTube video Yeh Hum Aa Gaye Hain Kahaan | Song with Lyrics | Veer Zaara | Shah Rukh Khan, Preity | Javed Akhtar
+
+Preview YouTube video John Michael Howell, JVKE, & ZVC - A Thousand Years (official lyric video)Preview YouTube video John Michael Howell, JVKE, & ZVC - A Thousand Years (official lyric video)
+
